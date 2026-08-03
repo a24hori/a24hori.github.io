@@ -13,6 +13,7 @@ email: hori.atsushi [*] nitech.ac.jp
 ## ニュース
 
 - 2026/08/03：ICBO2026 で発表しました（[link](https://bileveloptimization.org/icbo/2026/index.html)，[Anton Svensson](https://www.uoh.cl/investigacion/academico/anton-svensson-graan/)からの招待）
+- 2026/07/14：モンテカルロ・シミュレーションを追加（教育用）（[シミュレーションサイトへ](./monte_simulation.html)）
 - 2026/06/19：プレプリントを公開しました（[arXiv:2606.20013](https://arxiv.org/abs/2606.20013)）
 - 2026/05/08：ウェブサイトをリニューアルしました
 - 2026/05/07：プレプリントを公開しました（[arXiv:2605.05860](https://arxiv.org/abs/2605.05860)）
