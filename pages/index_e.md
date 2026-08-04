@@ -12,7 +12,8 @@ Please visit [researchmap](https://researchmap.jp/atsushi_hori) for my publicati
 
 ## News
 
-- 2026/08/03: Presented at ICBO2026 ([link](https://bileveloptimization.org/icbo/2026/index.html), invited by [Anton Svensson](https://www.uoh.cl/investigacion/academico/anton-svensson-graan/))
+- 2026/08/04: Released my profile in NITech website (in Japanese) [link](https://www.nitech.ac.jp/faculty/hori-atsushi.html)
+- 2026/08/03: Presented at [ICBO2026](https://bileveloptimization.org/icbo/2026/index.html), invited by [Anton Svensson](https://www.uoh.cl/investigacion/academico/anton-svensson-graan/))
 - 2026/06/19: Preprint released ([arXiv:2606.20013](https://arxiv.org/abs/2606.20013))
 - 2026/05/08: Website renewed
 - 2026/05/07: Preprint released ([arXiv:2605.05860](https://arxiv.org/abs/2605.05860))
