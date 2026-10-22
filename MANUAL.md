@@ -2,12 +2,19 @@
 
 ## 1. 前提（初回のみ）
 
-Node.js がインストールされていること。初回だけ以下を実行：
+Node.js 24.22.1 以上の 24 系を使用する。nvm を使用している環境では、
+リポジトリの `.nvmrc` に合わせて初回のセットアップを行う：
 
 ```bash
 cd ~/Documents/a24hori.github.io
-npm install
+source "$HOME/.nvm/nvm.sh"
+nvm install
+nvm use
+npm ci
 ```
+
+既に開いているターミナルでは、ビルド前に `nvm use` を実行する。
+依存パッケージは `package-lock.json` に固定された版を使用する。
 
 ---
 
@@ -76,7 +83,8 @@ field: 数理最適化，均衡問題への応用
 ---
 ```
 
-`noindex: true` を加えると検索エンジンに非公開になる（`class.md` で使用中）。
+`noindex: true` を加えると、検索エンジンに検索結果への掲載を控えるよう要求する（`class.md` で使用中）。
+閲覧を制限する機能ではなく、URL を知っていればアクセスできる。
 
 ### セクション（カード）の書き方
 

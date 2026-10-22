@@ -2,15 +2,21 @@
   "name": "a24hori-website",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": ">=24.22.1 <25"
+  },
   "scripts": {
     "build": "node build.js"
   },
   "devDependencies": {
     "gray-matter": "^4.0.3",
-    "marked": "^9.1.6"
+    "marked": "^18.1.1"
   },
   "dependencies": {
-    "katex": "^0.16.45",
-    "marked-katex-extension": "^5.1.8"
+    "katex": "0.18.10",
+    "marked-katex-extension": "^5.1.13"
+  },
+  "overrides": {
+    "js-yaml": "^3.15.2"
   }
 }
