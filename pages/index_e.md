@@ -25,3 +25,9 @@ Please visit [researchmap](https://researchmap.jp/atsushi_hori) for my publicati
 ## Contact
 
 Email: hori [*] nitech.ac.jp
+
+<p style="font-size: 0.8em; color: #999;">
+(This email address is published primarily for research and educational purposes.
+Using this email address, without my prior consent, as a recipient of advertising or promotional emails, newsletters, or any other similar
+distributions, or registering it to any mailing lists, is strictly prohibited.)
+</p>
