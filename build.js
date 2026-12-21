@@ -46,6 +46,14 @@ const PAGES = [
       { href: './links.html', ja: 'リンク' },
 		],
 	},
+  {
+    name: 'population_dynamics',
+    bilingual: false,
+    nav: [
+      { href: './index.html', ja: '← トップ' },
+      { href: './class.html', ja: '学生向け' },
+    ],
+  },
 ];
 // ============================================================
 
