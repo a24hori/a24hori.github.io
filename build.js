@@ -59,6 +59,15 @@ const PAGES = [
 
 const PAGES_DIR = 'pages';
 
+// 日本語のニュース欄で，各項目「2026/12/21：本文」を日付と本文の2つの要素に分ける．
+// これがないと，本文が折り返したときに2行目が日付の下に回り込む（表示は style.css の .news-item）．
+function splitNewsDates(html) {
+  return html.replace(
+    /<li>(\d{4}\/\d{2}\/\d{2})：([\s\S]*?)<\/li>/g,
+    '<li class="news-item"><span class="news-date">$1：</span><span class="news-body">$2</span></li>'
+  );
+}
+
 function wrapSectionsInCards(html) {
   return html
     .split(/(?=<h2[^>]*>)/)
@@ -68,7 +77,8 @@ function wrapSectionsInCards(html) {
       const heading = match
         ? match[1].replace(/<[^>]+>/g, '').toLowerCase().trim()
         : '';
-      return `<section class="card" data-section="${heading}">\n${s}</section>`;
+      const body = heading === 'ニュース' ? splitNewsDates(s) : s;
+      return `<section class="card" data-section="${heading}">\n${body}</section>`;
     })
     .join('\n');
 }

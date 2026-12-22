@@ -155,6 +155,22 @@ main {
   border-bottom: none;
 }
 
+/* ニュース欄：日付と本文を横に並べ，本文の折り返しを本文の列にそろえる（build.js の splitNewsDates） */
+.card ul li.news-item {
+  display: flex;
+}
+
+.news-date {
+  flex: none;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.news-body {
+  flex: 1;
+  min-width: 0;
+}
+
 .card ol {
   padding-left: 22px;
 }
