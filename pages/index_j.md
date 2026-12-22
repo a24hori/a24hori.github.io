@@ -12,6 +12,7 @@ email: hori.atsushi [*] nitech.ac.jp
 
 ## ニュース
 
+- 2026/12/21：演習2「線形動的システム」の補助資料として，人口予測のプログラムとデータの加工方法の解説を追加（教育用）（[解説ページへ](./population_dynamics.html)）
 - 2026/09/28：プレプリントを公開しました（[arXiv:2609.30898](https://arxiv.org/abs/2609.30898)）
 - 2026/08/04：教員紹介ウェブサイトが公開されました [研究・教員Navi/堀　篤史](https://www.nitech.ac.jp/faculty/hori-atsushi.html)
 - 2026/08/03：[ICBO2026](https://bileveloptimization.org/icbo/2026/index.html) で発表しました（[Anton Svensson](https://www.uoh.cl/investigacion/academico/anton-svensson-graan/)からの招待）
